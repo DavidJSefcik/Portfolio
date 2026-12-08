@@ -1,7 +1,7 @@
 CMI 3315-001 Final Project: David Sefcik
 =========================================
 
-LIVE URL:   [paste your GitHub Pages / Netlify / Vercel link here]
+LIVE URL:   
 OPTION:     B, Professional Landing Page (single page: video and photo editing services)
 
 FONTS (Google Fonts)
@@ -17,8 +17,8 @@ COLORS
   #ebe1d3  light tan (empty photo/video frames)
 
 IMAGE CREDITS
-  images/david.jpg ........................ [who took it?]
-  images/david-about.jpg .................. [who took it?]
+  images/david.jpg ........................ Simon Parmely (I did however do the edits and asked for this picture since its really hard to photography yourself)
+  images/david-about.jpg .................. David Sefcik (Previous Class Project)
   images/david-photo-human-4pan.jpg ....... David Sefcik (Texas Tech Humanities Center event)
   images/david-photo-human-daniel-nathan.jpg  David Sefcik (same event)
   images/david-photo-human-reception.jpg .. David Sefcik (same event)
@@ -31,5 +31,5 @@ LIGHTHOUSE SCORES (run on the live URL, mobile)
 
 NOTES
   Page start position is set by a short script so the top of the hero photo is
-  revealed by scrolling up. The navigation menu itself uses no JavaScript.
-  [Add anything about AI assistance here if your course requires it.]
+  revealed by scrolling up. 
+  Used AI to speed up sections I didn't know and to double check changes.
